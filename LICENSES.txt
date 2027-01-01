@@ -1,0 +1,33 @@
+使用说明：本网站免费分享给老师和学生使用，禁止商用或进行售卖。例如，不可以把本网站当作补习班的招生卖点。本说明只适用于网站本身的内容，字体和开源工具依照各自的授权条款使用。
+
+QQ.Tan · 历史课堂
+
+----------------------------------------
+网站用到的字体
+----------------------------------------
+
+1. 霞鹜文楷 LXGW WenKai
+   文件：fonts/wenkai.woff2（只收录网站用到的字）
+   授权：SIL Open Font License 1.1
+   授权全文：fonts/OFL-LXGWWenKai.txt
+   来源：https://github.com/lxgw/LxgwWenKai
+
+2. 站酷小薇体 ZCOOL XiaoWei
+   文件：fonts/xiaowei.woff2（只收录网站用到的字）
+   授权：SIL Open Font License 1.1
+   授权全文：fonts/OFL-ZCOOLXiaoWei.txt
+   来源：https://github.com/googlefonts/zcool-xiaowei
+
+----------------------------------------
+地图资料
+----------------------------------------
+
+Natural Earth（公有领域）
+   用在：js/maps.js 的海岸线
+   来源：https://www.naturalearthdata.com
+
+----------------------------------------
+开源工具
+----------------------------------------
+
+网站没有使用其他开源程序库。

@@ -6,7 +6,7 @@
   const list = GRADES.flatMap(G => G.units.map((u, i) => ({ id: `y${G.g}-${i + 1}`, G, i, title: u[0], page: u[1], k: u[2], plot: u[3], secs: u[4] })));
   const TINT = ['#1d4a33', '#7a2c1d', '#56743a', '#b98a3c', '#2f5a5e', '#6b3f22'];
   let stage, wall, at = 4;
-  const foot = '<footer><b>QQ.Tan</b><span>历史课堂 · 华小四年级至六年级</span></footer>';
+  const foot = '<footer><b>QQ.Tan</b><span>历史课堂 · 华小四年级至六年级</span><small class="lic">本网站免费分享，禁止商用或进行售卖。</small></footer>';
   const heroArt = () => `<svg viewBox="0 0 760 560" role="img" aria-label="宁夏、阿冰和小鼠鹿禾禾站在一本绿色古书前面">${DEFS}
     <g transform="translate(44 14) rotate(-3) scale(.72)">${torn([40, 20, 44, 24, 40], 'url(#t-news)', 7, { b: 640 })}</g>
     <g transform="translate(120 50) rotate(4)"><rect x="-6" y="-6" width="592" height="372" fill="${CREAM}"/><svg x="0" y="0" width="580" height="360" viewBox="90 0 830 515">${BG.seamap()}</svg></g>
@@ -19,7 +19,7 @@
 
   const bookHTML = u => `<a class="bk ${READY.has(u.id) ? '' : 'soon'} ${u.title.length > 10 ? 'lg' : ''}" href="#${u.id}" style="--c:${TINT[(u.i * 5 + u.G.g) % 6]};--h:${[0, 14, 5, 20, 9][u.i % 5]}px"><span class="no">${NUM[u.i]}</span><span class="tt">${u.title}</span>${kindIcon[u.k]}${save[u.id] ? '<b class="rib">完成</b>' : ''}${READY.has(u.id) ? '' : '<em>制作中</em>'}</a>`;
   function home(g) {
-    app.innerHTML = `<header class="hero"><div class="ht"><h1>历史课堂</h1><p>打开一本古书，跟着宁夏、阿冰和小鼠鹿禾禾，走进课本里的故事。</p><p class="go"><a class="b main" href="#y4-9">看故事动画</a><a class="b" href="#y4-1">做探索任务</a></p></div><div class="ha">${heroArt()}</div></header>
+    app.innerHTML = `<header class="hero"><div class="ht"><h1>历史课堂</h1><small class="free">免费分享，禁止商用</small><p>打开一本古书，跟着宁夏、阿冰和小鼠鹿禾禾，走进课本里的故事。</p><p class="go"><a class="b main" href="#y4-9">看故事动画</a><a class="b" href="#y4-1">做探索任务</a></p></div><div class="ha">${heroArt()}</div></header>
     <main class="wall"><div class="route"><p class="key"><span>${kindIcon.s}故事动画</span><span>${kindIcon.m}主题任务</span></p><nav aria-label="选择年级">${GRADES.map(G => `<button type="button" data-g="${G.g}">${G.name}</button>`).join('<i aria-hidden="true"></i>')}</nav></div>
     <div class="cam"><div class="rock"><div class="summit"></div>${GRADES.slice().reverse().map(G => `<section class="lv" id="grade-${G.g}" data-g="${G.g}"><div class="lane"></div><div class="ledge"><h2>${G.name}<small>${G.sub}</small></h2></div><div class="case"><div class="shelf" style="--n:${G.units.length}">${list.filter(u => u.G === G).map(bookHTML).join('')}</div></div></section>`).join('')}<div class="ground"></div><svg class="team" aria-hidden="true"></svg></div></div></main>${foot}`;
     wall = new Wall(app.querySelector('.wall'), g || at); wall.on = g => at = g;

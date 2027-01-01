@@ -88,7 +88,7 @@ class Stage {
   }
 }
 function showCard(c) {
-  const d = document.getElementById('dlg'); d.innerHTML = `<div class="note"><svg viewBox="-70 -110 140 124" aria-hidden="true">${DEFS}${draw(c.k)}</svg><h3>${esc(c.n)}</h3>${c.t.map(x => `<p>${rich(x)}</p>`).join('')}<small>课本第 ${c.p} 页</small><button class="b main" type="button">收好</button></div>`;
+  const d = document.getElementById('dlg'); d.innerHTML = `<div class="note"><svg viewBox="-70 -110 140 124" aria-hidden="true">${DEFS}${draw(c.k)}</svg><h3>${esc(c.n)}</h3>${c.t.map(x => `<p>${rich(x)}</p>`).join('')}<small>课本第 ${c.p} 页</small><button class="b main" type="button">收好</button><small class="lic">免费分享，禁止商用</small></div>`;
   d.querySelector('button').onclick = () => d.close(); d.onclick = e => { if (e.target === d) d.close(); }; d.showModal();
 }
 

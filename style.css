@@ -76,3 +76,5 @@ dialog{border:0;background:none;padding:14px;max-width:min(520px,100vw)}dialog::
 @media(max-width:1000px){.shelf{grid-template-columns:repeat(6,1fr)}.wall{--lane:104px}}
 @media(max-width:760px){.wall{--lane:60px}.lv{padding:0 66px 0 6px}.shelf{grid-template-columns:repeat(5,1fr)}.case{border-width:8px;border-bottom:0;padding:2px 3px 0}.bk{height:calc(268px - var(--h)*.6);margin-inline:1.5px;padding-top:9px}.bk .tt{font-size:17px;letter-spacing:0}.bk.lg .tt{font-size:15px}.bk .no{font-size:17px;padding:3px 4px}.bk em{font-size:13px;padding:3px 2px}.bk .rib{right:-3px;font-size:13px;padding:8px 3px 13px}.ledge{height:158px;padding-bottom:16px}.route{justify-content:center}.route button{padding:4px 13px}.route i{width:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* 免费分享的说明 */
+.free{display:inline-block;margin-top:16px;padding:3px 14px;border:solid var(--gold);border-width:1.5px 0;font:19px/1.5 var(--k);color:#f3dfae}footer .lic{flex:1 0 100%;font-size:17px;line-height:1.5;color:#e6dcb8;text-wrap:balance;word-break:keep-all}.note .lic{display:block;margin-top:12px}
